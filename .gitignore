@@ -6,7 +6,6 @@
 # Backup and temporary files
 **/*.rs.bk
 Cargo.lock.bak
-.env
 fix.md
 
 # Auto-generated test and coverage output
@@ -30,5 +29,10 @@ octoshift*.log
 # IDE and OS metadata
 .DS_Store
 .idea/
-.vscode/
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
